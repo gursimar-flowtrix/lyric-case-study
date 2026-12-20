@@ -123,16 +123,40 @@
   .lv2-rail { display: none; }
 }
 
-/* gallery rows: one card, or two cards of the same width and height */
-.lv2-row { display: flex; gap: var(--gap); align-items: stretch; }
-.lv2-cell { flex: 1 1 0; min-width: 0; }
+/* gallery rows: one card, or two cards side by side, and every card the same
+   height: half the gallery width (the gallery is the size container). Two-up
+   cards are square. A single card keeps its own 972 x 624 design and is cropped
+   to that height; --crop sets which part shows (0 top, 0.5 middle, 1 bottom). */
+.lv2-gallery { container-type: inline-size; }
+.lv2-row { display: flex; gap: var(--gap); }
+.lv2-cell {
+  --h: calc((100cqw - var(--gap)) / 2);
+  flex: 1 1 0;
+  min-width: 0;
+  height: var(--h);
+  overflow: hidden;
+  border-radius: var(--r-tile);
+  isolation: isolate;
+}
 .lv2-cell > * { width: 100% !important; max-width: none !important; margin: 0 !important; }
-/* tall cards sit two to a row as near-square tiles, like the reference */
-.lyv2 .lv2-cell > .tall { aspect-ratio: var(--lv2-tall, 1); }
+.lv2-cell > .tall { aspect-ratio: auto !important; height: 100% !important; }
+.lv2-cell:only-child > :not(.ly-ba) {
+  margin-top: calc(-1 * var(--crop, 0.5) * (100cqw * 624 / 972 - var(--h))) !important;
+}
+.lv2-cell:has(> .ly-laptop) { --crop: 0.35; }
+.lv2-cell:has(> .ly-roles) { --crop: 0.3; }
+.lv2-cell:has(> .ly-mesh) { --crop: 0.4; }
+.lv2-cell:has(> .ly-cities) { --crop: 0.62; }
+.lv2-cell:has(> .ly-terrain) { --crop: 0.5; }
+.lv2-cell:has(> .ly-cb) { --crop: 0.45; }
+.lv2-cell:has(> .ly-mv) { --crop: 0.55; }
+.lv2-cell:has(> .ly-ba) { height: auto; overflow: visible; }
 @media (max-width: 900px) {
+  .lv2-gallery { container-type: normal; }
   .lv2-row { flex-direction: column; }
-  .lv2-cell { flex: none; width: 100%; }
-  .lyv2 .lv2-cell > .tall { aspect-ratio: 474 / 600; }
+  .lv2-cell { flex: none; width: 100%; height: auto; }
+  .lv2-cell:only-child > :not(.ly-ba) { margin-top: 0 !important; }
+  .lv2-cell > .tall { aspect-ratio: 474 / 600 !important; height: auto !important; }
 }
 
 /* the project column ends with the before/after card; impact sits below, outside it */

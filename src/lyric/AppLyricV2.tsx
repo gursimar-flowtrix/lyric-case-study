@@ -41,17 +41,22 @@ const Row = ({ children }: { children: ReactNode }) => (
 )
 
 function GalleryV2() {
+  /* same order as the sidebar layout: single, single, two, two, single, two, two,
+     single, single, two, single, single, two, single */
   return (
     <>
       <Row><HeroLaptop /></Row>
+      <Row><RoleCards /></Row>
       <Row><PlatformStack /><AgentLoop /></Row>
-      <Row><RoleCards /><MeshTablet /></Row>
       <Row><PhoneAbout /><AgentsTitle /></Row>
+      <Row><MeshTablet /></Row>
       <Row><WhyStack /><StatsBento /></Row>
       <Row><TerrainShot /><LyricUI /></Row>
-      <Row><CitiesGlobe /><TypeShot /></Row>
+      <Row><CitiesGlobe /></Row>
+      <Row><TypeShot /></Row>
       <Row><PaletteIndex /><TypeSpecimen /></Row>
-      <Row><ConnectBoard /><Multiverse /></Row>
+      <Row><ConnectBoard /></Row>
+      <Row><Multiverse /></Row>
       <Row><StoryColumns /><SpeakerStack /></Row>
       <Row><BeforeAfter /></Row>
     </>
