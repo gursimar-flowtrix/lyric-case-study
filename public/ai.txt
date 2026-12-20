@@ -1,0 +1,4 @@
+# Private case study. No AI training, indexing or retrieval.
+User-Agent: *
+Disallow: /
+Disallow: *
