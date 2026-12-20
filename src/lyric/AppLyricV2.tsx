@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Footer, More, Nav } from '../tpl/Chrome'
 import { Children, type ReactNode } from 'react'
-import { Impact, TerrainShot, TypeShot } from './AppLyric'
+import { TerrainShot, TypeShot } from './AppLyric'
 import HeroLaptop from './HeroLaptop'
 import RoleCards from './RoleCards'
 import { PlatformStack } from './PlatformStack'
@@ -168,9 +168,6 @@ export function AppLyricV2() {
           <GalleryV2 />
         </div>
       </main>
-      <div className="lv2-after">
-        <Impact />
-      </div>
       <More />
       <Footer />
     </>
