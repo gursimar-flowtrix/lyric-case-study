@@ -19,7 +19,7 @@
   ],
   "redirects": [
     {
-      "source": "/((?!robots\\.txt$|ai\\.txt$).*)",
+      "source": "/((?!robots\\.txt$|ai\\.txt$|__no-ai-crawlers$).*)",
       "has": [
         {
           "type": "header",
