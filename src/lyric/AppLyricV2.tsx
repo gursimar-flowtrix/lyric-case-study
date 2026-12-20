@@ -15,7 +15,6 @@ import LyricUI from './LyricUI'
 import CitiesGlobe from './CitiesGlobe'
 import PaletteIndex from './PaletteIndex'
 import TypeSpecimen from './TypeSpecimen'
-import Testimonial from './Testimonial'
 import ConnectBoard from './ConnectBoard'
 import StoryColumns from './StoryColumns'
 import SpeakerStack from './SpeakerStack'
@@ -51,11 +50,9 @@ function GalleryV2() {
       <Row><StatsBento /><TerrainShot /><LyricUI /></Row>
       <Row><PaletteIndex /><CitiesGlobe /></Row>
       <Row><TypeShot /><TypeSpecimen /></Row>
-      <Row><Testimonial /></Row>
       <Row><ConnectBoard /><StoryColumns /></Row>
       <Row><SpeakerStack /><Multiverse /></Row>
       <Row><BeforeAfter /></Row>
-      <Impact />
     </>
   )
 }
@@ -165,6 +162,9 @@ export function AppLyricV2() {
           <GalleryV2 />
         </div>
       </main>
+      <div className="lv2-after">
+        <Impact />
+      </div>
       <More />
       <Footer />
     </>

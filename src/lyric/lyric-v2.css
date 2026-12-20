@@ -133,3 +133,17 @@
   .lv2-row { flex-direction: column; }
   .lv2-cell { flex: none; width: 100%; }
 }
+
+/* the project column ends with the before/after card; impact sits below, outside it */
+.lv2-after { padding: var(--gap) var(--gap) 0 calc(var(--lv2-rail) + 0px); }
+@media (max-width: 900px) { .lv2-after { padding: var(--gap); } }
+
+/* before/after: a shorter card in line with the other rows; the window shows the top of each homepage */
+.lv2-cell:has(> .ly-ba) { --a: 2.6; }
+.lyv2 .ly-shot.ly-ba { aspect-ratio: 2.6; background-size: 3.78% 9.83%, 100% 100%; }
+.lyv2 .ly-ba-l, .lyv2 .ly-ba-r { top: 1.4cqw; }
+.lyv2 .ly-ba-l { left: 14cqw; }
+.lyv2 .ly-ba-r { right: 14cqw; }
+.lyv2 .ly-ba-win { top: 4.4cqw; left: 14cqw; width: 72cqw; }
+.lyv2 .ly-ba-view { aspect-ratio: auto; height: 29.6cqw; }
+.lyv2 .ly-shot.ly-ba .ly-ba-view img { object-position: top; }
