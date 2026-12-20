@@ -16,5 +16,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/v2",
+      "destination": "/v2/",
+      "permanent": false
+    },
+    {
+      "source": "/versions",
+      "destination": "/versions/",
+      "permanent": false
+    }
   ]
 }

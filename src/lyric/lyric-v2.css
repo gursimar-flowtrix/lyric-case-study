@@ -1,0 +1,168 @@
+/* ───────────── Lyric V2: project column that folds into a rail, full-bleed gallery ───────────── */
+.lyv2 {
+  --gap: 8px;
+  --lv2-open: clamp(320px, 29vw, 430px);
+  --lv2-rail: 88px;
+  --lv2-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.lv2 {
+  display: flex;
+  align-items: flex-start;
+  padding: 8px 8px 0 0;
+}
+.lv2-info {
+  position: sticky;
+  top: 8px;
+  flex: none;
+  width: var(--lv2-open);
+  height: calc(100vh - 16px - var(--nav-vis, 0px));
+  height: calc(100dvh - 16px - var(--nav-vis, 0px));
+  transition: width 0.55s var(--lv2-ease);
+  overflow: hidden;
+}
+.lv2.is-rail .lv2-info { width: var(--lv2-rail); }
+.lv2-gallery { flex: 1 1 auto; min-width: 0; }
+
+/* open state */
+.lv2-open {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--lv2-open);
+  padding: 16px 28px 20px 24px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: opacity 0.25s ease, transform 0.45s var(--lv2-ease);
+}
+.lv2.is-rail .lv2-open { opacity: 0; transform: translateX(-24px); pointer-events: none; }
+.lv2-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--ink);
+}
+.lv2-lede {
+  margin: 10px 0 0;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--text-2, #454545);
+}
+.lv2-tags {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.lv2-stats {
+  margin: 0 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  border-top: 1px solid var(--grey-200);
+}
+.lv2-stats > div { padding-top: 14px; }
+.lv2-stats dt { font-size: 28px; font-weight: 400; letter-spacing: -0.04em; color: var(--ink); line-height: 1; }
+.lv2-stats dd { margin: 8px 0 0; font-size: 14px; font-weight: 500; line-height: 1.3; color: var(--text-3); }
+.lv2-body {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-3);
+}
+.lv2-visit { margin-top: 22px; align-self: flex-start; }
+.lv2-visit .btn-ftx-icon svg { width: 14px; }
+
+/* rail state */
+.lv2-rail {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--lv2-rail);
+  padding: 20px 0 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.lv2.is-rail .lv2-rail { opacity: 1; pointer-events: auto; transition: opacity 0.35s ease 0.3s; }
+.lv2-rail-name {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.lv2-rail-visit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink);
+}
+.lv2-rail-visit span { font-size: 12px; font-weight: 500; }
+
+@media (prefers-reduced-motion: reduce) {
+  .lv2-info, .lv2-open, .lv2-rail { transition: none !important; }
+}
+@media (max-width: 900px) {
+  .lv2 { display: block; padding: 8px; }
+  .lv2-info { position: static; width: auto !important; height: auto; overflow: visible; }
+  .lv2-open { position: static; width: auto; opacity: 1 !important; transform: none !important; pointer-events: auto !important; gap: 28px; padding: 16px 8px 24px; }
+  .lv2-rail { display: none; }
+}
+
+/* gallery rows: one card, or two cards of the same width and height */
+.lv2-row { display: flex; gap: var(--gap); align-items: stretch; }
+.lv2-cell { flex: 1 1 0; min-width: 0; }
+.lv2-cell > * { width: 100% !important; max-width: none !important; margin: 0 !important; }
+/* tall cards sit two to a row as near-square tiles, like the reference */
+.lyv2 .lv2-cell > .tall { aspect-ratio: var(--lv2-tall, 1); }
+@media (max-width: 900px) {
+  .lv2-row { flex-direction: column; }
+  .lv2-cell { flex: none; width: 100%; }
+  .lyv2 .lv2-cell > .tall { aspect-ratio: 474 / 600; }
+}
+
+/* the project column ends with the before/after card; impact sits below, outside it */
+.lv2-after { padding: var(--gap) var(--gap) 0 calc(var(--lv2-rail) + 0px); }
+@media (max-width: 900px) { .lv2-after { padding: var(--gap); } }
+
+/* before/after: one full-screen card (100vh). The browser window is sized from the
+   card's height, so the whole homepage view fits; the custom properties are
+   resolved in the children, where the card is the size container. */
+.lyv2 .ly-shot.ly-ba {
+  aspect-ratio: auto;
+  height: 100vh;
+  height: 100dvh;
+  container-type: size;
+  background-size: 50px 50px, 100% 100%;
+  --ba-vh: calc(84cqh - 1.95cqw);
+  --ba-w: min(86cqw, calc(var(--ba-vh) * 1.497));
+}
+.lyv2 .ly-ba-l, .lyv2 .ly-ba-r { top: 3.2cqh; }
+.lyv2 .ly-ba-l { left: calc(50cqw - var(--ba-w) / 2); }
+.lyv2 .ly-ba-r { right: calc(50cqw - var(--ba-w) / 2); }
+.lyv2 .ly-ba-win { top: 9cqh; width: var(--ba-w); left: calc(50cqw - var(--ba-w) / 2); }
+.lyv2 .ly-ba-view { aspect-ratio: auto; height: var(--ba-vh); }
+.lyv2 .ly-shot.ly-ba .ly-ba-view img { object-position: top; }
+@media (max-width: 900px) {
+  .lyv2 .ly-shot.ly-ba { height: auto; aspect-ratio: 972 / 624; container-type: inline-size; --ba-vh: 56cqw; --ba-w: 84cqw; }
+  .lyv2 .ly-ba-l, .lyv2 .ly-ba-r { top: 3cqw; }
+  .lyv2 .ly-ba-win { top: 6.9cqw; }
+}
+/* "Why attend" in a square card: start the stack higher so the text fits */
+.lyv2 .lv2-cell > .ly-why .ly-why-card { top: 15%; }
+.lyv2 .lv2-cell > .ly-why .ly-why-card img { aspect-ratio: 349 / 165; }
+.lyv2 .lv2-cell > .ly-why .ly-why-head { height: 14cqw; }

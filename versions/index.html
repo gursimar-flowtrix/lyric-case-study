@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate, noai, noimageai, max-snippet:0, max-image-preview:none, max-video-preview:0" />
+    <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+    <meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet" />
+    <meta name="referrer" content="no-referrer" />
+<title>Lyric case study — versions</title>
+<style>
+  :root {
+    --ink: #121212;
+    --muted: #ffffffa6;
+    font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--ink);
+    background: #f6f7f6;
+  }
+  * { box-sizing: border-box; }
+  /* the page itself never scrolls: each version scrolls inside its own frame */
+  html, body { margin: 0; height: 100%; overflow: hidden; }
+  /* each version fills the window and scrolls inside its own frame, like the real page */
+  .stage { height: 100vh; height: 100dvh; }
+  .stage iframe { display: block; width: 100%; height: 100%; border: 0; }
+  .stage[hidden] { display: none; }
+  .stage p { margin: 0; padding: 40px 20px; font-size: 15px; }
+
+  /* floating version switch, bottom right */
+  .switch {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px;
+    border-radius: 999px;
+    background: rgb(18 18 18 / 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px -8px rgb(0 0 0 / 0.35), 0 0 0 1px rgb(255 255 255 / 0.06) inset;
+  }
+  .tabs { display: flex; gap: 2px; }
+  .tabs button {
+    appearance: none;
+    border: 0;
+    background: none;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--muted);
+    padding: 8px 15px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background .2s, color .2s;
+  }
+  .tabs button:hover { color: #fff; }
+  .tabs button[aria-selected="true"] { background: #fff; color: var(--ink); }
+  .switch button:focus-visible,
+  .open:focus-visible { outline: 2px solid #0fd375; outline-offset: 2px; }
+  .open {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    margin-left: 2px;
+    border-radius: 999px;
+    color: var(--muted);
+    border-left: 1px solid rgb(255 255 255 / 0.12);
+    border-radius: 0 999px 999px 0;
+    transition: color .2s;
+  }
+  .open:hover { color: #fff; }
+  @media (max-width: 640px) {
+    .switch { right: 12px; bottom: 12px; }
+    .tabs button { padding: 7px 12px; }
+  }
+</style>
+</head>
+<body>
+  <nav class="switch" aria-label="Version">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="t-v1" aria-controls="v1" aria-selected="true">V1</button>
+      <button role="tab" id="t-v2" aria-controls="v2" aria-selected="false">V2</button>
+    </div>
+    <a class="open" id="open" href="../" target="_blank" rel="noopener" title="Open this version on its own" aria-label="Open this version on its own">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+    </a>
+  </nav>
+
+  <section class="stage" id="v1" role="tabpanel" aria-labelledby="t-v1" title="Lyric case study — V1">
+    <p><a href="../">Open Lyric case study V1</a></p>
+  </section>
+  <section class="stage" id="v2" role="tabpanel" aria-labelledby="t-v2" title="Lyric case study — V2" hidden>
+    <p><a href="../v2/">Open Lyric case study V2</a></p>
+  </section>
+
+<script type="module">
+  const LINKS = { v1: "../", v2: "../v2/" };
+  const done = new Set();
+
+  // each version loads the first time its tab is opened, then stays loaded
+  function load(id) {
+    if (done.has(id)) return;
+    done.add(id);
+    const el = document.getElementById(id);
+    const f = document.createElement("iframe");
+    f.src = LINKS[id];
+    f.title = el.title;
+    el.replaceChildren(f);
+  }
+
+  function show(id) {
+    for (const k of Object.keys(LINKS)) {
+      const on = k === id;
+      document.getElementById(k).hidden = !on;
+      document.getElementById("t-" + k).setAttribute("aria-selected", String(on));
+    }
+    document.getElementById("open").href = LINKS[id];
+    history.replaceState(null, "", "#" + id);
+    load(id);
+  }
+
+  for (const k of Object.keys(LINKS)) document.getElementById("t-" + k).addEventListener("click", () => show(k));
+  addEventListener("keydown", (e) => {
+    const k = { "1": "v1", "2": "v2" }[e.key];
+    if (k) show(k);
+  });
+  const start = location.hash.slice(1);
+  show(LINKS[start] ? start : "v1");
+</script>
+</body>
+</html>
