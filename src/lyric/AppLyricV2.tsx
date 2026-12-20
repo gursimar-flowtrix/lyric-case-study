@@ -9,11 +9,16 @@ import { Gallery } from './AppLyric'
  * threshold (not scrubbed by the scroll).
  */
 
-const TAGS = ['Website', 'Branding', 'Webflow dev', '3D']
+const base = import.meta.env.BASE_URL
+const TAGS = [
+  { icon: 'icon-bag.svg', label: 'AI-first supply chain' },
+  { icon: 'icon-people.svg', label: 'Executives & data scientists' },
+  { icon: 'icon-dollar.svg', label: 'Brand identity & 3D' },
+]
 const STATS = [
   ['10+', 'Pages'],
-  ['4 wks', 'To launch'],
-  ['10x', 'Faster updates'],
+  ['4 weeks', 'To launch'],
+  ['10x', 'Faster content updates'],
 ]
 
 function useRail() {
@@ -37,9 +42,9 @@ function useRail() {
   return rail
 }
 
-const Chevron = () => (
-  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-    <path d="m9 6 6 6-6 6" />
+const ArrowUR = ({ className }: { className?: string }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+    <path d="M7 17 17 7M9 7h8v8" />
   </svg>
 )
 const External = () => (
@@ -65,8 +70,15 @@ export function AppLyricV2() {
               <p className="lv2-lede">The AI-first platform supply chain teams use to model, plan and decide on one system</p>
               <ul className="lv2-tags">
                 {TAGS.map((t) => (
-                  <li key={t}>{t}</li>
+                  <li key={t.label} className="chip">
+                    <img src={`${base}ft/${t.icon}`} width={16} height={16} alt="" />
+                    {t.label}
+                  </li>
                 ))}
+                <li className="chip built-chip">
+                  <img src={`${base}ft/logo-webflow.svg`} width={20} height={18} alt="" style={{ objectFit: 'contain' }} />
+                  Built on Webflow
+                </li>
               </ul>
             </div>
             <div className="lv2-bottom">
@@ -83,8 +95,12 @@ export function AppLyricV2() {
                 product or keep up with how fast the team ships. Flowtrix gave Lyric a brand of its own and a Webflow site that speaks to supply chain
                 executives and data scientists at once, with 3D renders of the platform and a CMS for every story, event and resource.
               </p>
-              <a className="lv2-visit" href="https://www.lyric.tech" target="_blank" rel="noreferrer" tabIndex={rail ? -1 : 0}>
-                Visit Lyric <Chevron />
+              <a className="btn-ftx lv2-visit" href="https://www.lyric.tech" target="_blank" rel="noreferrer" tabIndex={rail ? -1 : 0}>
+                <span>Visit Lyric website</span>
+                <span className="btn-ftx-icon">
+                  <ArrowUR className="is-default" />
+                  <ArrowUR className="is-invert" />
+                </span>
               </a>
             </div>
           </div>

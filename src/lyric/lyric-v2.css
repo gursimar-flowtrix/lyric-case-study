@@ -39,73 +39,47 @@
 .lv2.is-rail .lv2-open { opacity: 0; transform: translateX(-24px); pointer-events: none; }
 .lv2-title {
   margin: 0;
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
   color: var(--ink);
 }
 .lv2-lede {
   margin: 10px 0 0;
-  font-size: 15px;
-  line-height: 1.15;
-  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 400;
   letter-spacing: -0.01em;
-  text-transform: uppercase;
-  color: var(--ink);
+  color: var(--text-2, #454545);
 }
 .lv2-tags {
   list-style: none;
-  margin: 18px 0 0;
+  margin: 20px 0 0;
   padding: 0;
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 8px;
-}
-.lv2-tags li {
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  padding: 4px 10px;
-  border: 1px solid var(--ink);
-  border-radius: 999px;
-  color: var(--ink);
+  gap: 8px;
 }
 .lv2-stats {
-  margin: 0 0 18px;
+  margin: 0 0 20px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
   border-top: 1px solid var(--grey-200);
 }
-.lv2-stats > div { padding-top: 10px; }
-.lv2-stats dt { font-size: 26px; font-weight: 500; letter-spacing: -0.03em; color: var(--ink); line-height: 1; }
-.lv2-stats dd { margin: 6px 0 0; font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-3); }
+.lv2-stats > div { padding-top: 14px; }
+.lv2-stats dt { font-size: 28px; font-weight: 400; letter-spacing: -0.04em; color: var(--ink); line-height: 1; }
+.lv2-stats dd { margin: 8px 0 0; font-size: 14px; font-weight: 500; line-height: 1.3; color: var(--text-3); }
 .lv2-body {
   margin: 0;
-  font-size: 11px;
-  line-height: 1.4;
-  font-weight: 500;
-  text-transform: uppercase;
-  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-3);
 }
-.lv2-visit {
-  margin-top: 20px;
-  align-self: flex-start;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 14px 22px;
-  border-radius: 999px;
-  background: var(--ink);
-  color: #fff;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  transition: transform 0.3s var(--lv2-ease);
-}
-.lv2-visit:hover { transform: translateX(3px); }
+.lv2-visit { margin-top: 22px; align-self: flex-start; }
+.lv2-visit .btn-ftx-icon svg { width: 14px; }
 
 /* rail state */
 .lv2-rail {
@@ -126,10 +100,9 @@
 .lv2-rail-name {
   writing-mode: vertical-rl;
   transform: rotate(180deg);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
   color: var(--ink);
 }
 .lv2-rail-visit {
@@ -139,7 +112,7 @@
   gap: 6px;
   color: var(--ink);
 }
-.lv2-rail-visit span { font-size: 9px; letter-spacing: 0.04em; text-transform: uppercase; }
+.lv2-rail-visit span { font-size: 12px; font-weight: 500; }
 
 @media (prefers-reduced-motion: reduce) {
   .lv2-info, .lv2-open, .lv2-rail { transition: none !important; }
