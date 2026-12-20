@@ -1,0 +1,495 @@
+/* ───────────── Dolfin case study V2: showcase layout, Flowtrix look ───────────── */
+
+.v2 {
+  /* proportions measured from Studio Huncho's case study page: ~3% side
+     margins, a sidebar ~21.5% of the screen, ~3.2% between sidebar and grid,
+     ~1.3% between tiles, side-by-side tiles at 4:5 */
+  --v2-margin: clamp(20px, 3vw, 56px);
+  --v2-wrap: min(100% - 2 * var(--v2-margin), 1800px);
+  --side-w: clamp(280px, 21.5vw, 400px);
+  --col-gap: clamp(28px, 3.2vw, 60px);
+  --pad: 24px; /* vertical: space under the nav, and the sidebar's top/bottom inset */
+  --gap: clamp(14px, 1.3vw, 24px); /* between tiles */
+  /* labels use the Flowtrix site font too, no monospace */
+  --mono: var(--font);
+}
+
+/* same container as V1: 80px side margins (32px tablet, 20px phone), max 1600px */
+.v2-main {
+  display: grid;
+  grid-template-columns: var(--side-w) minmax(0, 1fr);
+  column-gap: var(--col-gap);
+  row-gap: var(--pad);
+  width: var(--v2-wrap);
+  margin-inline: auto;
+  padding-block: var(--pad);
+  position: relative;
+}
+
+/* a plain header: it scrolls off with the page instead of sticking or sliding */
+.v2 .nav {
+  position: relative;
+}
+
+.v2-mono {
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+/* ── Sidebar: sticky, full screen height, story in the middle, more work at the foot ── */
+
+.v2-side {
+  position: sticky;
+  /* nav scrolls away with the page; the sidebar's top rides up with it and
+     then locks, while its bottom (and the Book a call button) stays pinned
+     to the bottom of the screen. --nav-vis is the part of the nav still on
+     screen, set from the scroll position. */
+  top: var(--pad);
+  align-self: start;
+  height: calc(100vh - 2 * var(--pad) - var(--nav-vis, 0px));
+  height: calc(100dvh - 2 * var(--pad) - var(--nav-vis, 0px));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 18px 16px;
+  /* solid card with a real edge, so it reads against the light wash at the top too */
+  border: 1px solid var(--grey-200);
+  border-radius: var(--r-tile);
+  background: #fff;
+  box-shadow: var(--shadow-card);
+  /* never scrolls: the open chapter's text gives up space instead (see .v2-acc) */
+  overflow: hidden;
+}
+.v2-side::-webkit-scrollbar { display: none; }
+
+.v2-side-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.v2-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.v2-back svg { transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
+.v2-back:hover svg { transform: translateX(-3px); }
+
+
+/* Big client name that retypes itself when the first mockup is hovered */
+.v2-title {
+  margin: 22px 0 14px;
+  font-size: clamp(40px, 3.6vw, 56px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1;
+  min-height: 1em;
+  white-space: nowrap;
+  display: flex;
+  align-items: stretch;
+}
+
+.v2-meta {
+  margin: 0;
+  font-size: 13px;
+  border-top: 1px solid var(--grey-200);
+}
+.v2-meta > div {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--grey-200);
+}
+.v2-meta dt { color: var(--text-4); font-weight: 500; }
+.v2-meta dd {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  min-width: 0;
+}
+.v2-meta dd a { display: inline-flex; align-items: center; gap: 4px; }
+.v2-meta dd a svg { width: 12px; height: 12px; transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+.v2-meta dd a:hover svg { transform: translate(2px, -2px); }
+.v2-meta-logo { display: block; width: 58px; height: auto; }
+
+.v2-lede {
+  margin: 16px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--text-2);
+}
+
+.v2-story {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--grey-200);
+  min-height: 200px;
+}
+.v2-story-k {
+  color: var(--brand-600);
+  display: block;
+  margin-bottom: 8px;
+}
+.v2-story h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+.v2-story p {
+  margin: 0 0 8px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--text-3);
+}
+
+.v2-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: var(--r-card);
+  background: linear-gradient(135deg, #0d1412, #163a2c);
+  color: #fff;
+  font-size: 13px;
+}
+.v2-cta b { display: inline-flex; align-items: center; gap: 6px; color: #b7f5cf; }
+
+/* ── Media grid: edge to edge, tight gutters ── */
+
+.v2-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  min-width: 0;
+  position: relative;
+}
+.v2-chapter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  scroll-margin-top: calc(var(--nav-h) + 16px);
+}
+.v2 .v2-pair { gap: var(--gap); }
+.v2 .v2-pair > .tile.tall { aspect-ratio: 4 / 5; }
+.v2 .v2-grid .tile { border-radius: var(--r-tile); }
+
+/* the wide tiles fill a full row: keep their own proportions */
+.v2-full > .tile,
+.v2-full > * { width: 100%; }
+
+
+/* text cells */
+.v2-text-pair > * { min-height: 260px; }
+.v2-stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  padding: clamp(20px, 2.4vw, 36px);
+  border-radius: var(--r-tile);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  margin: 0;
+}
+.v2-stat .v2-mono { color: var(--brand-600); }
+.v2-stat-v {
+  font-size: clamp(64px, 8vw, 132px);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+}
+.v2-stat p { margin: 0; color: var(--text-3); font-size: 15px; max-width: 30ch; }
+
+/* ── Floating chapter pill ── */
+
+.v2-pill {
+  position: sticky;
+  bottom: 18px;
+  align-self: center;
+  z-index: 20;
+  display: flex;
+  gap: 2px;
+  margin-top: calc(-1 * var(--gap));
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(13, 20, 18, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px #0d141233;
+  max-width: calc(100% - 24px);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.v2-pill {
+  transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1), translate 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.v2-pill.off {
+  opacity: 0;
+  translate: 0 16px;
+  pointer-events: none;
+}
+.v2-pill button {
+  position: relative;
+  border: 0;
+  background: none;
+  padding: 8px 12px;
+  border-radius: 999px;
+  color: #ffffff8c;
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.v2-pill button:hover { color: #fff; }
+.v2-pill button.on { color: var(--neutral-950); }
+.v2-pill button span { position: relative; }
+.v2-pill-bg {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: #c8f7a0;
+}
+
+/* ── Studio-Freight-style hover on the first mockup ── */
+
+.sf {
+  position: relative;
+  outline: none;
+  cursor: crosshair;
+}
+.sf-box {
+  position: relative;
+  border-radius: var(--r-tile);
+  overflow: hidden;
+  isolation: isolate;
+}
+.sf-media { position: relative; }
+/* block grid: each cell turns what is under it into one coarse, blurred pixel */
+.sf-grid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  pointer-events: none;
+  z-index: 2;
+}
+.sf-grid > i {
+  visibility: hidden;
+  /* a hair of overlap so no seam shows between blocks */
+  margin: 0 -0.5px -0.5px 0;
+}
+.sf-grid > i.on {
+  visibility: visible;
+  backdrop-filter: blur(18px) saturate(1.35) brightness(1.04);
+  -webkit-backdrop-filter: blur(18px) saturate(1.35) brightness(1.04);
+}
+
+/* hairline frame */
+.sf-frame {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+  border: 1px solid var(--ink);
+  opacity: 0;
+  pointer-events: none;
+}
+.sf.on .sf-frame { opacity: 1; }
+
+
+/* ── More case studies: same columns as the page above ── */
+
+.v2-more {
+  display: grid;
+  grid-template-columns: var(--side-w) minmax(0, 1fr);
+  column-gap: var(--col-gap);
+  row-gap: 32px;
+  width: var(--container);
+  margin-inline: auto;
+  padding-block: clamp(64px, 7vw, 120px);
+  align-items: start;
+}
+.v2-more-intro {
+  position: sticky;
+  top: var(--pad);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+.v2-more-intro h2 {
+  margin: 0;
+  font-size: clamp(32px, 2.8vw, 44px);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+.v2-more-intro p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text-3); }
+.v2-more-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: var(--chip);
+  font-size: 15px;
+  font-weight: 600;
+  color: #454545;
+}
+.v2-more-all svg { transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+.v2-more-all:hover svg { transform: translate(2px, -2px); }
+.v2-study { display: flex; flex-direction: column; gap: 12px; color: inherit; }
+.v2-study-img {
+  aspect-ratio: 600 / 380;
+  border-radius: var(--r-tile);
+  overflow: hidden;
+  background: #101010;
+}
+.v2-study-img img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.v2-study:hover .v2-study-img img { transform: scale(1.04); }
+.v2-study-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.v2-study-meta h3 { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
+.v2-study-meta span { font-size: 15px; color: var(--text-3); white-space: nowrap; }
+.v2-study-meta b { color: var(--ink); font-weight: 600; }
+.v2-study p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text-3); }
+
+/* ── Sidebar chapters: an accordion, the current one open (replaces the bottom pill) ── */
+
+.v2-side-top {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.v2-acc {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.v2-acc-item { flex: none; }
+.v2-acc-item.on {
+  flex: 0 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.v2-acc-item.on > button { flex: none; }
+.v2-acc-item { border-bottom: 1px solid var(--grey-200); }
+.v2-acc-item > button {
+  all: unset;
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  padding: 11px 0;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--text-3);
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.v2-acc-item > button:hover,
+.v2-acc-item.on > button { color: var(--ink); }
+.v2-acc-item > button:focus-visible { outline: 2px solid var(--brand-500); outline-offset: 2px; border-radius: 4px; }
+.v2-acc-body {
+  overflow: hidden;
+  flex: 0 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.v2-acc-text {
+  padding-bottom: 14px;
+  /* takes whatever height is left in the sidebar, and scrolls inside itself if the text is longer */
+  flex: 0 1 auto;
+  min-height: 48px;
+  overflow: auto;
+  mask-image: linear-gradient(#000 calc(100% - 28px), transparent);
+  scrollbar-width: none;
+}
+.v2-acc-text::-webkit-scrollbar { display: none; }
+.v2-acc-text h2 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+.v2-acc-text p {
+  margin: 0 0 8px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--text-3);
+}
+
+/* small "next case study" link that appears at the bottom of the sidebar at the end */
+.v2-side-next {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 12px 12px 12px 16px;
+  border-radius: var(--r-card);
+  background: linear-gradient(135deg, #0d1412, #163a2c);
+  color: #fff;
+  box-shadow: 0 10px 24px -10px rgb(13 20 18 / 0.55);
+}
+.v2-side-next span { display: grid; gap: 2px; font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
+.v2-side-next small { font-size: 12px; font-weight: 500; letter-spacing: 0; color: #b7f5cf; }
+.v2-side-next svg {
+  flex: none;
+  box-sizing: content-box;
+  padding: 9px;
+  border-radius: 999px;
+  background: #c8f7a0;
+  color: #0d1412;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.v2-side-next:hover svg { transform: translateX(3px); }
+.v2-side-next:focus-visible { outline: 2px solid var(--brand-500); outline-offset: 2px; }
+
+/* the footer is uncovered rather than scrolled in: see FooterReveal */
+.v2-foot { overflow: clip; position: relative; }
+
+/* ── Responsive ── */
+
+@media (width <= 1024px) {
+  .v2-main { grid-template-columns: 1fr; }
+  .v2-side {
+    position: static;
+    height: auto;
+  }
+  .v2-story { min-height: 0; }
+  .v2-more { grid-template-columns: 1fr; }
+  .v2-more-intro { position: static; }
+  .v2-acc-text { overflow: visible; }
+  .v2-side { overflow: visible; }
+}
+@media (width <= 640px) {
+  .v2-pill button { padding: 7px 10px; }
+}

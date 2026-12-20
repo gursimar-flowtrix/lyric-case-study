@@ -1,0 +1,1669 @@
+{
+ "_meta": {
+  "source": "figma oqeUux5xGEA2uYy9qrxykB",
+  "cardKeyNote": "card ids in roles[].cards are \"<role>-<n>\"; append -user / -flipper for cards map",
+  "section": {
+   "width": 1744,
+   "gap": 56,
+   "padding": "40px 0 120px",
+   "tabs": {
+    "bar": "white pill, padding 8px, gap 12px, radius 99px, shadow 0 8px 12px #4a657229",
+    "tab": "Bricolage Grotesque 700 16px, #013752, padding 8px 16px, radius 99px",
+    "active": "bg #f9a8d4cc, 1px border #f9a8d4"
+   },
+   "title": "Bricolage Grotesque 800 48px/1.2 white, text-shadow 0 8px 24px #4a657229",
+   "body": "Plus Jakarta Sans 500 20px/1.4 white, centered, gap 32px from title",
+   "cardRow": "flex gap 16px centered, padding 16px 8px"
+  },
+  "card": {
+   "width": 420,
+   "height": 240,
+   "padding": 16,
+   "radius": 16,
+   "bg": "#ffffff",
+   "overflow": "hidden",
+   "layout": "column, space-between: eyebrow top, message group bottom (gap 16px)",
+   "eyebrow": "Bricolage Grotesque 500 16px/1.2 uppercase",
+   "avatar": "32px circle; photo: 1px border #00000014 over bg colour; flipper: #f9a8d4 circle, smile svg ~20px wide centred, shadow 0 8px 12px #4a657229"
+  }
+ },
+ "roles": [
+  {
+   "slug": "everyone",
+   "tab": "Everyone",
+   "title": "Flipper for Everyone",
+   "body": "Flipper brings everything together in one place, giving every team a clear, shared understanding of performance, compensation, and impact. It connects data, insights, and actions across the organization, so everyone—from reps to leadership—can stay aligned, move faster, and make better decisions with confidence.",
+   "bodyMaxWidth": 1200,
+   "overlay": "linear-gradient(200.66deg, rgba(0,0,0,0.3) 31.009%, rgba(0,0,0,0.1) 83.495%)",
+   "cards": [
+    "sales-1",
+    "revops-1",
+    "hr-3",
+    "finance-1"
+   ],
+   "nodeId": "9001:77761",
+   "bg": "./img/fx/bg-everyone.webp"
+  },
+  {
+   "slug": "sales",
+   "tab": "Sales Reps",
+   "title": "Flipper for Sales Reps",
+   "body": "Flipper gives reps a clear view of their performance and earnings, helping them understand where they stand and what to do next. It simplifies commission plans and provides real-time guidance so they can move faster and keep momentum.",
+   "bodyMaxWidth": 1000,
+   "overlay": "linear-gradient(194.91deg, rgba(0,0,0,0.3) 24.749%, rgba(0,0,0,0.1) 81.77%)",
+   "cards": [
+    "sales-1",
+    "sales-3",
+    "sales-2",
+    "sales-4"
+   ],
+   "nodeId": "9001:77771",
+   "bg": "./img/fx/bg-sales.webp"
+  },
+  {
+   "slug": "leaders",
+   "tab": "Sales Leaders",
+   "title": "Flipper for Sales Leaders",
+   "body": "Flipper gives sales leaders a clear view of team performance and how it connects to compensation. It highlights gaps, surfaces opportunities, and provides real-time insights to help guide decisions, keep the team on track, and drive better results.",
+   "bodyMaxWidth": 1000,
+   "overlay": "linear-gradient(195.92deg, rgba(0,0,0,0.3) 27.299%, rgba(0,0,0,0.1) 81.443%)",
+   "cards": [
+    "leaders-1",
+    "leaders-3",
+    "leaders-2",
+    "leaders-4"
+   ],
+   "nodeId": "9001:77781",
+   "bg": "./img/fx/bg-leaders.webp"
+  },
+  {
+   "slug": "revops",
+   "tab": "RevOps",
+   "title": "Flipper for RevOps & Admins",
+   "body": "Flipper gives RevOps and admins full control, from design to validation. It helps build better plans, simulate changes before they go live, and ensures every calculation is fully traceable—so you can manage complexity with confidence and accuracy.",
+   "bodyMaxWidth": 1000,
+   "overlay": "linear-gradient(196.10deg, rgba(0,0,0,0.3) 31.537%, rgba(0,0,0,0.1) 81.419%)",
+   "cards": [
+    "revops-1",
+    "revops-3",
+    "revops-2",
+    "revops-4"
+   ],
+   "nodeId": "9001:77791",
+   "bg": "./img/fx/bg-revops.webp"
+  },
+  {
+   "slug": "finance",
+   "tab": "Finance",
+   "title": "Flipper for Finance",
+   "body": "Flipper gives finance teams full visibility and control over commission spend. It enables accurate forecasting under different scenarios, flags risks before they become issues, and provides audit-ready records for every payout.",
+   "bodyMaxWidth": 1000,
+   "overlay": "linear-gradient(195.42deg, rgba(0,0,0,0.3) 25.332%, rgba(0,0,0,0.1) 80.757%)",
+   "cards": [
+    "finance-3",
+    "finance-1",
+    "finance-2",
+    "finance-4"
+   ],
+   "nodeId": "9001:77801",
+   "bg": "./img/fx/bg-finance.webp"
+  },
+  {
+   "slug": "hr",
+   "tab": "HR",
+   "title": "Flipper for HR & Compensation",
+   "body": "Flipper helps HR and compensation teams communicate plans clearly and reduce friction across the org. It explains plan logic to reps, resolves questions before they escalate, and keeps commission eligibility in sync automatically. The result is fewer inquiries, higher trust, and better engagement.",
+   "bodyMaxWidth": 1000,
+   "overlay": "linear-gradient(188.64deg, rgba(0,0,0,0.3) 22.646%, rgba(0,0,0,0.1) 87.185%)",
+   "cards": [
+    "hr-3",
+    "hr-1",
+    "hr-4",
+    "hr-2"
+   ],
+   "nodeId": "9001:77811",
+   "bg": "./img/fx/bg-hr.webp"
+  }
+ ],
+ "cards": {
+  "revops-1-user": {
+   "nodeId": "9001:78131",
+   "side": "user",
+   "role": "revops",
+   "number": "1",
+   "eyebrow": {
+    "text": "for revops",
+    "color": "#f472b6",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "Create a new AE comp plan based on this "
+    },
+    {
+     "text": "AE_commission-letter_2026.pdf",
+     "color": "#007e8a"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-lana.webp",
+    "bg": "#d4b5ad"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-revops.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "revops-2-user": {
+   "nodeId": "9001:78142",
+   "side": "user",
+   "role": "revops",
+   "number": "2",
+   "eyebrow": {
+    "text": "for revops",
+    "color": "#f472b6",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "Show all disputes opened this month and their status."
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-lana.webp",
+    "bg": "#d4b5ad"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-revops.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "revops-3-user": {
+   "nodeId": "9001:78177",
+   "side": "user",
+   "role": "revops",
+   "number": "3",
+   "eyebrow": {
+    "text": "for revops",
+    "color": "#f472b6",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "There are 5 managers who still haven’t submitted their validations for this period"
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-revops.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right",
+   "buttons": [
+    {
+     "bg": "#f9a8d4",
+     "color": "#013752",
+     "font": "Plus Jakarta Sans 700 12px/1.2",
+     "padding": "6px 16px",
+     "radius": "99px",
+     "decor": {
+      "src": "./img/fx/button-glow.svg",
+      "note": "57px #013752 circle at left:-44px top:-50px, clipped by button (overflow hidden) -> dark corner accent"
+     },
+     "text": "Send reminder"
+    }
+   ],
+   "buttonsAlign": "right (bubble items-end), gap 8px"
+  },
+  "revops-4-user": {
+   "nodeId": "9001:78153",
+   "side": "user",
+   "role": "revops",
+   "number": "4",
+   "eyebrow": {
+    "text": "for revops",
+    "color": "#f472b6",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "The 12% target increase would push 8 reps below their first commission threshold."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-revops.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "sales-1-user": {
+   "nodeId": "9001:78205",
+   "side": "user",
+   "role": "sales",
+   "number": "1",
+   "eyebrow": {
+    "text": "for sales REPS",
+    "color": "#007e8a",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "I thought I was going to earn 1,200€ for this deal. Why it’s just 900€?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-drew.webp",
+    "bg": "#d1dfc3"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-sales.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "sales-2-user": {
+   "nodeId": "9001:78227",
+   "side": "user",
+   "role": "sales",
+   "number": "2",
+   "eyebrow": {
+    "text": "for sales REPS",
+    "color": "#007e8a",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "How much commission am I projected to make if the Acme deal closes this month?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-drew.webp",
+    "bg": "#d1dfc3"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-sales.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "sales-3-user": {
+   "nodeId": "9001:78249",
+   "side": "user",
+   "role": "sales",
+   "number": "3",
+   "eyebrow": {
+    "text": "for sales REPS",
+    "color": "#007e8a",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "You’re currently €11k away from hitting your accelerator threshold. The two most likely deals to help you reach it this week are NovaTech and BrightGrid."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-sales.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "sales-4-user": {
+   "nodeId": "9001:78281",
+   "side": "user",
+   "role": "sales",
+   "number": "4",
+   "eyebrow": {
+    "text": "for sales REPS",
+    "color": "#007e8a",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "I noticed 4 of your open opportunities are scheduled to close next quarter, but moving just one enterprise deal into this month could increase your commission payout by 38% due to accelerators."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-sales.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "leaders-1-user": {
+   "nodeId": "9001:78216",
+   "side": "user",
+   "role": "leaders",
+   "number": "1",
+   "eyebrow": {
+    "text": "for sales LEADERS",
+    "color": "#007e8a",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "Are any reps at risk of missing their quarterly incentive?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-kelly.webp",
+    "bg": "#d8c7b6"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-sales.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "leaders-2-user": {
+   "nodeId": "9001:78238",
+   "side": "user",
+   "role": "leaders",
+   "number": "2",
+   "eyebrow": {
+    "text": "for sales LEADERS",
+    "color": "#007e8a",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "Which team should I focus on before month-end?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-kelly.webp",
+    "bg": "#d8c7b6"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-sales.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "leaders-3-user": {
+   "nodeId": "9001:78265",
+   "side": "user",
+   "role": "leaders",
+   "number": "3",
+   "eyebrow": {
+    "text": "for sales LEADERS",
+    "color": "#007e8a",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "Five reps are less than 5% away from their next commission tier, so I sent each of them a personalized motivational message."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-sales.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right",
+   "link": {
+    "text": "See list of reps",
+    "color": "#3398a7",
+    "font": "Inter 600 14px/20px",
+    "align": "right"
+   }
+  },
+  "leaders-4-user": {
+   "nodeId": "9001:78297",
+   "side": "user",
+   "role": "leaders",
+   "number": "4",
+   "eyebrow": {
+    "text": "for sales LEADERS",
+    "color": "#007e8a",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "The new challenge is creating momentum. Reps outside the usual top performers now hold 4 of the top 10 leaderboard spots. Want to see who’s driving it?"
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-sales.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "finance-1-user": {
+   "nodeId": "9001:78345",
+   "side": "user",
+   "role": "finance",
+   "number": "1",
+   "eyebrow": {
+    "text": "for finance",
+    "color": "#84cc16",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "Why are commission payouts projected higher than budget this quarter?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-rene.webp",
+    "bg": "#dfcc9f"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-finance.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "finance-2-user": {
+   "nodeId": "9001:78380",
+   "side": "user",
+   "role": "finance",
+   "number": "2",
+   "eyebrow": {
+    "text": "for finance",
+    "color": "#84cc16",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "Can you explain the spike in commission accruals this month?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-rene.webp",
+    "bg": "#dfcc9f"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-finance.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "finance-3-user": {
+   "nodeId": "9001:78321",
+   "side": "user",
+   "role": "finance",
+   "number": "3",
+   "eyebrow": {
+    "text": "for finance",
+    "color": "#84cc16",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "AE France team goal is behind pace. You may want to launch a challenge. You still have 3,000€ left on your budget. Do you want to launch one?"
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-finance.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "finance-4-user": {
+   "nodeId": "9001:78356",
+   "side": "user",
+   "role": "finance",
+   "number": "4",
+   "eyebrow": {
+    "text": "for finance",
+    "color": "#84cc16",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "Based on current pipeline trends, commission payouts next quarter are likely to exceed forecast by approximately €410k unless attainment caps or accelerator thresholds are adjusted."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-finance.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "hr-1-user": {
+   "nodeId": "9001:78415",
+   "side": "user",
+   "role": "hr",
+   "number": "1",
+   "eyebrow": {
+    "text": "for hr & Compensation",
+    "color": "#013752",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "Why did sales commission disputes increase this quarter?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-orlando.webp",
+    "bg": "#cfc3a7"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-hr.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "hr-2-user": {
+   "nodeId": "9001:78450",
+   "side": "user",
+   "role": "hr",
+   "number": "2",
+   "eyebrow": {
+    "text": "for hr & Compensation",
+    "color": "#013752",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "Are our compensation plans contributing to rep turnover?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-orlando.webp",
+    "bg": "#cfc3a7"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-hr.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "hr-3-user": {
+   "nodeId": "9001:78391",
+   "side": "user",
+   "role": "hr",
+   "number": "3",
+   "eyebrow": {
+    "text": "for hr & Compensation",
+    "color": "#013752",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "I detected signs of compensation dissatisfaction among the SDR team. Mentions of payout fairness and commission transparency increased significantly."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-hr.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "hr-4-user": {
+   "nodeId": "9001:78426",
+   "side": "user",
+   "role": "hr",
+   "number": "4",
+   "eyebrow": {
+    "text": "for hr & Compensation",
+    "color": "#013752",
+    "textShadow": null
+   },
+   "message": [
+    {
+     "text": "High-performing reps who consistently exceed quota are experiencing payout compression due to capped accelerators. Historically, this pattern has preceded increased attrition risk"
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-hr.svg",
+    "size": 338,
+    "left": -292,
+    "top": 208
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 0 12px",
+    "shadow": null
+   },
+   "avatarAlign": "right"
+  },
+  "revops-1-flipper": {
+   "nodeId": "9001:78461",
+   "side": "flipper",
+   "role": "revops",
+   "number": "1",
+   "eyebrow": {
+    "text": "for revops",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "AE Comp plan created. I noticed one thing worth improving:  No expiration rule — Unpaid commissions may remain pending indefinitely."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-revops.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left",
+   "buttons": [
+    {
+     "bg": "#f9a8d4",
+     "color": "#013752",
+     "font": "Plus Jakarta Sans 700 12px/1.2",
+     "padding": "6px 16px",
+     "radius": "99px",
+     "decor": {
+      "src": "./img/fx/button-glow.svg",
+      "note": "57px #013752 circle at left:-44px top:-50px, clipped by button (overflow hidden) -> dark corner accent"
+     },
+     "text": "Check  AE Comp Plan"
+    },
+    {
+     "bg": "#f9a8d4",
+     "color": "#013752",
+     "font": "Plus Jakarta Sans 700 12px/1.2",
+     "padding": "6px 16px",
+     "radius": "99px",
+     "decor": {
+      "src": "./img/fx/button-glow.svg",
+      "note": "57px #013752 circle at left:-44px top:-50px, clipped by button (overflow hidden) -> dark corner accent"
+     },
+     "text": "Configure expliration rule"
+    }
+   ],
+   "buttonsAlign": "right (bubble items-end), gap 8px"
+  },
+  "revops-2-flipper": {
+   "nodeId": "9001:78485",
+   "side": "flipper",
+   "role": "revops",
+   "number": "2",
+   "eyebrow": {
+    "text": "for revops",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Here are the commission disputes opened this month:"
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-revops.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left",
+   "list": [
+    "DSP-104 — Sarah Kim — €3,250 — Missing deal credit",
+    "DSP-105 — Marco Ruiz — €1,100 — Incorrect split"
+   ]
+  },
+  "revops-3-flipper": {
+   "nodeId": "9001:78514",
+   "side": "flipper",
+   "role": "revops",
+   "number": "3",
+   "eyebrow": {
+    "text": "for revops",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Thanks for the heads up"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-lana.webp",
+    "bg": "#d4b5ad"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-revops.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "revops-4-flipper": {
+   "nodeId": "9001:78502",
+   "side": "flipper",
+   "role": "revops",
+   "number": "4",
+   "eyebrow": {
+    "text": "for revops",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Run a scenario with lower entry thresholds and show the budget impact."
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-lana.webp",
+    "bg": "#d4b5ad"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-revops.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "sales-1-flipper": {
+   "nodeId": "9001:78526",
+   "side": "flipper",
+   "role": "sales",
+   "number": "1",
+   "eyebrow": {
+    "text": "for sales REPS",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "This deal made you climb to tier 3, with a 4% commission, but the first 500€ of this deal are still calculated under tier 2 (3% commission)."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-sales.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "sales-2-flipper": {
+   "nodeId": "9001:78612",
+   "side": "flipper",
+   "role": "sales",
+   "number": "2",
+   "eyebrow": {
+    "text": "for sales REPS",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "If Acme closes at the current amount (€84k ARR):\n- your estimated payout this quarter increases from €18,400 to €26,900 because the deal pushes you into the 1.5x accelerator tier.\n- Q2 attainment goes from 91% to 108%."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-sales.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "sales-3-flipper": {
+   "nodeId": "9001:78574",
+   "side": "flipper",
+   "role": "sales",
+   "number": "3",
+   "eyebrow": {
+    "text": "for sales REPS",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "And what if I close NovaTech and Bluewave, will I hit it?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-drew.webp",
+    "bg": "#d1dfc3"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-sales.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "sales-4-flipper": {
+   "nodeId": "9001:78646",
+   "side": "flipper",
+   "role": "sales",
+   "number": "4",
+   "eyebrow": {
+    "text": "for sales REPS",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Which deal would have the biggest impact if I pull it forward?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-drew.webp",
+    "bg": "#d1dfc3"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-sales.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "leaders-1-flipper": {
+   "nodeId": "9001:78550",
+   "side": "flipper",
+   "role": "leaders",
+   "number": "1",
+   "eyebrow": {
+    "text": "for sales LEADERS",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Yes. Four reps are currently below the minimum threshold. Two of them could still qualify if they close their expected deals this week."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-sales.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "leaders-2-flipper": {
+   "nodeId": "9001:78629",
+   "side": "flipper",
+   "role": "leaders",
+   "number": "2",
+   "eyebrow": {
+    "text": "for sales LEADERS",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "The SMB team. They’re 12% below target, but most of the gap is concentrated in five reps who are still within reach."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-sales.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "leaders-3-flipper": {
+   "nodeId": "9001:78593",
+   "side": "flipper",
+   "role": "leaders",
+   "number": "3",
+   "eyebrow": {
+    "text": "for sales LEADERS",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Show me who they are and whether they have enough pipeline."
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-kelly.webp",
+    "bg": "#d8c7b6"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-sales.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "leaders-4-flipper": {
+   "nodeId": "9001:78665",
+   "side": "flipper",
+   "role": "leaders",
+   "number": "4",
+   "eyebrow": {
+    "text": "for sales LEADERS",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Yes, show me the leaderboard and what each rep did to move up."
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-kelly.webp",
+    "bg": "#d8c7b6"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-sales.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "finance-1-flipper": {
+   "nodeId": "9001:78695",
+   "side": "flipper",
+   "role": "finance",
+   "number": "1",
+   "eyebrow": {
+    "text": "for finance",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Commission expense is currently forecasted 18% above budget primarily due to enterprise accelerators triggering earlier than expected. Three large deals from the healthcare segment alone account for €240k in additional payout exposure."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-finance.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "finance-2-flipper": {
+   "nodeId": "9001:78723",
+   "side": "flipper",
+   "role": "finance",
+   "number": "2",
+   "eyebrow": {
+    "text": "for finance",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Accruals increased because 11 reps crossed their quarterly accelerator thresholds after the Atlas deal closed. Additionally, expansion revenue contributed 27% more commissionable volume compared to last month."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-finance.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left",
+   "note": "empty 156x26 spacer below text in Figma"
+  },
+  "finance-3-flipper": {
+   "nodeId": "9001:78684",
+   "side": "flipper",
+   "role": "finance",
+   "number": "3",
+   "eyebrow": {
+    "text": "for finance",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Sure! Lets give 300€ prize for the first 5 reps who reach it. Thanks for noticing!"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-rene.webp",
+    "bg": "#dfcc9f"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-finance.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "finance-4-flipper": {
+   "nodeId": "9001:78712",
+   "side": "flipper",
+   "role": "finance",
+   "number": "4",
+   "eyebrow": {
+    "text": "for finance",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Can you simulate the impact of raising the accelerator threshold from 100% to 110% attainment?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-rene.webp",
+    "bg": "#dfcc9f"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-finance.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "hr-1-flipper": {
+   "nodeId": "9001:78752",
+   "side": "flipper",
+   "role": "hr",
+   "number": "1",
+   "eyebrow": {
+    "text": "for hr & Compensation",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Commission disputes rose 34% compared to last quarter. The biggest drivers were unclear split-credit rules, mid-quarter territory changes, and inconsistent understanding of accelerator calculations among new hires."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-hr.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left",
+   "note": "empty 156x26 spacer below text in Figma"
+  },
+  "hr-2-flipper": {
+   "nodeId": "9001:78781",
+   "side": "flipper",
+   "role": "hr",
+   "number": "2",
+   "eyebrow": {
+    "text": "for hr & Compensation",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Yes. Reps with below-average payout predictability are 2.3x more likely to leave within 12 months. The strongest correlation appears in teams where commission calculations are finalized more than 30 days after quarter close."
+    }
+   ],
+   "avatar": {
+    "type": "flipper",
+    "src": "./img/fx/flipper-smile.svg",
+    "bg": "#f9a8d4"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-hr.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left",
+   "note": "empty 156x26 spacer below text in Figma"
+  },
+  "hr-3-flipper": {
+   "nodeId": "9001:78741",
+   "side": "flipper",
+   "role": "hr",
+   "number": "3",
+   "eyebrow": {
+    "text": "for hr & Compensation",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Which teams or regions show the highest risk?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-orlando.webp",
+    "bg": "#cfc3a7"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-hr.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  },
+  "hr-4-flipper": {
+   "nodeId": "9001:78770",
+   "side": "flipper",
+   "role": "hr",
+   "number": "4",
+   "eyebrow": {
+    "text": "for hr & Compensation",
+    "color": "#ffffff",
+    "textShadow": "0 2px 8px #4a657229"
+   },
+   "message": [
+    {
+     "text": "Can you identify which top performers are most at risk of leaving?"
+    }
+   ],
+   "avatar": {
+    "type": "photo",
+    "src": "./img/fx/avatar-orlando.webp",
+    "bg": "#cfc3a7"
+   },
+   "background": "#ffffff",
+   "ellipse": {
+    "src": "./img/fx/ellipse-flip-hr.svg",
+    "size": 535,
+    "left": -58,
+    "top": -178
+   },
+   "bubble": {
+    "bg": "#f1f5f9",
+    "color": "#334155",
+    "font": "Inter 400 14px/20px",
+    "padding": "10px 16px",
+    "radius": "12px 12px 12px 0",
+    "shadow": "0 8px 12px #4a657229"
+   },
+   "avatarAlign": "left"
+  }
+ }
+}

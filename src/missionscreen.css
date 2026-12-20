@@ -1,0 +1,4 @@
+.ms-root{position:absolute;inset:0;overflow:hidden;background:#fff}
+.ms-track{position:absolute;left:0;top:0;animation-name:ms-scroll;animation-iteration-count:infinite;animation-timing-function:linear;will-change:transform}
+.ms-sec{display:block;width:100%;object-fit:fill;animation-iteration-count:infinite;animation-timing-function:ease-out;backface-visibility:hidden}
+@media (prefers-reduced-motion:reduce){.ms-track,.ms-sec{animation:none!important}}

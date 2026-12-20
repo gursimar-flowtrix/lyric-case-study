@@ -1,0 +1,33 @@
+.ms2 { position: absolute; inset: 0; background: #f9f8f5; overflow: hidden; font-family: var(--font-jakarta, 'Plus Jakarta Sans'), sans-serif; }
+.ms2-nav { position: absolute; left: 0; right: 0; top: 0; height: 87.4px; z-index: 2; background-position: 0 0; background-size: 437px auto; background-repeat: no-repeat; }
+.ms2-burger { position: absolute; right: 22px; top: 22px; width: 44px; height: 26px; background: #f9f8f5; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 5px; padding-right: 6px; }
+.ms2-burger i { display: block; width: 24px; height: 2.6px; border-radius: 2px; background: #0d2f3f; }
+.ms2-burger i:nth-child(2) { width: 18px; }
+.ms2-view { position: absolute; left: 0; right: 0; top: 87.4px; bottom: 0; overflow: hidden; }
+.ms2-page { position: relative; will-change: transform; }
+.ms2-flash { position: absolute; inset: 0; background: #f9f8f5; pointer-events: none; }
+.ms2-sec { padding: 64px 22px 64px; text-align: center; color: #002233; }
+.ms2-sec p { margin: 0 0 18px; font: 500 20.3px/28.5px var(--font-jakarta); color: #002233; }
+.ms2-wm { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .06em; }
+.ms2-wm > span { display: inline-block; }
+.ms2-h1, .ms2-h2 { margin: 0 0 26px; font-family: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', sans-serif; font-weight: 800; letter-spacing: 0; }
+.ms2-h1 { font-size: 38px; line-height: 45.6px; }
+.ms2-h2 { font-size: 33.2px; line-height: 39.8px; }
+.ms2-eye { font: 400 18px/21.7px 'Bricolage Grotesque Variable', 'Bricolage Grotesque', sans-serif !important; text-transform: uppercase; color: #007e8a !important; margin-bottom: 14px !important; }
+.ms2-hero { padding-top: 34px; }
+.ms2-mission { background: #daff87; padding: 80px 22px 90px; }
+.ms2-mani { background: #002233; color: #f9f8f5; }
+.ms2-mani .ms2-h2 { color: #f9f8f5; }
+.ms2-mani .ms2-eye { color: #daff87 !important; }
+.ms2-mi { display: flex; gap: 18px; text-align: left; margin: 0 0 34px; }
+.ms2-num { flex: 0 0 auto; width: 58px; font: 700 36.6px/36.6px 'Bricolage Grotesque Variable', 'Bricolage Grotesque', sans-serif; color: #daff87; display: block; }
+.ms2-mt { font: 700 22.8px/31.9px var(--font-jakarta); color: #f9f8f5; margin-bottom: 12px; }
+.ms2-mani .ms2-mi p { font: 400 18.1px/25.3px var(--font-jakarta); color: #f9f8f5; opacity: .75; margin: 0; }
+.ms2-team { background: #f9f8f5; }
+.ms2-values { background: #f9a8d4; }
+.ms2-values .ms2-eye { color: #f9f8f5 !important; }
+.ms2-card { background: #ffffff59; border-radius: 14px; padding: 22px 20px 4px; text-align: left; margin-bottom: 14px; }
+.ms2-card b { display: block; font: 700 22.8px/31.9px var(--font-jakarta); margin-bottom: 10px; }
+.ms2-cta { padding: 24px 16px 40px; }
+.ms2-ctac { border-radius: 22px; overflow: hidden; }
+.ms2-ctac img { display: block; width: 100%; }
