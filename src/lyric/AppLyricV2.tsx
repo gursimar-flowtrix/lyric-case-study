@@ -1,6 +1,26 @@
 import { useEffect, useState } from 'react'
 import { Footer, More, Nav } from '../tpl/Chrome'
-import { Gallery } from './AppLyric'
+import { Children, type ReactNode } from 'react'
+import { Impact, TerrainShot, TypeShot } from './AppLyric'
+import HeroLaptop from './HeroLaptop'
+import RoleCards from './RoleCards'
+import { PlatformStack } from './PlatformStack'
+import AgentLoop from './AgentLoop'
+import PhoneAbout from './PhoneAbout'
+import AgentsTitle from './AgentsTitle'
+import MeshTablet from './MeshTablet'
+import WhyStack from './WhyStack'
+import StatsBento from './StatsBento'
+import LyricUI from './LyricUI'
+import CitiesGlobe from './CitiesGlobe'
+import PaletteIndex from './PaletteIndex'
+import TypeSpecimen from './TypeSpecimen'
+import Testimonial from './Testimonial'
+import ConnectBoard from './ConnectBoard'
+import StoryColumns from './StoryColumns'
+import SpeakerStack from './SpeakerStack'
+import Multiverse from './Multiverse'
+import { BeforeAfter } from './BeforeAfter'
 
 /**
  * Lyric case study, V2 layout: a project column on the left that holds the
@@ -10,6 +30,35 @@ import { Gallery } from './AppLyric'
  */
 
 const base = import.meta.env.BASE_URL
+
+/** One gallery row: tiles keep their proportions and share one height
+    (each tile's flex-grow is its aspect ratio), like the reference grid. */
+const Row = ({ children }: { children: ReactNode }) => (
+  <div className="lv2-row">
+    {Children.map(children, (c) => (
+      <div className="lv2-cell">{c}</div>
+    ))}
+  </div>
+)
+
+function GalleryV2() {
+  return (
+    <>
+      <Row><HeroLaptop /></Row>
+      <Row><RoleCards /><PlatformStack /></Row>
+      <Row><AgentLoop /><PhoneAbout /><AgentsTitle /></Row>
+      <Row><MeshTablet /><WhyStack /></Row>
+      <Row><StatsBento /><TerrainShot /><LyricUI /></Row>
+      <Row><PaletteIndex /><CitiesGlobe /></Row>
+      <Row><TypeShot /><TypeSpecimen /></Row>
+      <Row><Testimonial /></Row>
+      <Row><ConnectBoard /><StoryColumns /></Row>
+      <Row><SpeakerStack /><Multiverse /></Row>
+      <Row><BeforeAfter /></Row>
+      <Impact />
+    </>
+  )
+}
 const TAGS = [
   { icon: 'icon-bag.svg', label: 'AI-first supply chain' },
   { icon: 'icon-people.svg', label: 'Executives & data scientists' },
@@ -113,7 +162,7 @@ export function AppLyricV2() {
           </div>
         </aside>
         <div className="lv2-gallery v2-grid">
-          <Gallery />
+          <GalleryV2 />
         </div>
       </main>
       <More />

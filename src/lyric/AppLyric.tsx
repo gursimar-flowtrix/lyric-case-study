@@ -135,7 +135,37 @@ function SideBar({ cur }: { cur: ChapterId }) {
   )
 }
 
-function Impact() {
+/** s07a: the Lyric wordmark over a wireframe landscape. */
+export function TerrainShot() {
+  return (
+    <motion.figure
+      className="ly-shot tall ly-terrain"
+      initial={{ opacity: 0, y: 24 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.9, ease: X }}
+    >
+      <img src={img('s07a')} alt="Lyric wordmark over a wireframe landscape" loading="lazy" decoding="async" />
+    </motion.figure>
+  )
+}
+
+/** s09: the type specimen on a lit cube. */
+export function TypeShot() {
+  return (
+    <motion.figure
+      className="ly-shot wide ly-terrain"
+      initial={{ opacity: 0, y: 24 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.9, ease: X }}
+    >
+      <img src={img('s09')} alt="Lyric type specimen on a lit cube, Light to Black" loading="lazy" decoding="async" />
+    </motion.figure>
+  )
+}
+
+export function Impact() {
   return (
     <div className="ly-impact">
       <p className="ly-label">[IMPACT]</p>
@@ -184,27 +214,11 @@ export function Gallery() {
         <StatsBento />
       </Pair>
       <Pair>
-        <motion.figure
-          className="ly-shot tall ly-terrain"
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.9, ease: X }}
-        >
-          <img src={img('s07a')} alt="Lyric wordmark over a wireframe landscape" loading="lazy" decoding="async" />
-        </motion.figure>
+        <TerrainShot />
         <LyricUI />
       </Pair>
       <CitiesGlobe />
-      <motion.figure
-        className="ly-shot wide ly-terrain"
-        initial={{ opacity: 0, y: 24 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
-        transition={{ duration: 0.9, ease: X }}
-      >
-        <img src={img('s09')} alt="Lyric type specimen on a lit cube, Light to Black" loading="lazy" decoding="async" />
-      </motion.figure>
+      <TypeShot />
       <Pair>
         <PaletteIndex />
         <TypeSpecimen />

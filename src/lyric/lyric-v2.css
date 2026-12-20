@@ -1,7 +1,6 @@
 /* ───────────── Lyric V2: project column that folds into a rail, full-bleed gallery ───────────── */
 .lyv2 {
   --gap: 8px;
-  --r-tile: 8px;
   --lv2-open: clamp(320px, 29vw, 430px);
   --lv2-rail: 88px;
   --lv2-ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -122,4 +121,15 @@
   .lv2-info { position: static; width: auto !important; height: auto; overflow: visible; }
   .lv2-open { position: static; width: auto; opacity: 1 !important; transform: none !important; pointer-events: auto !important; gap: 28px; padding: 16px 8px 24px; }
   .lv2-rail { display: none; }
+}
+
+/* gallery rows: equal-height tiles, widths follow each tile's aspect ratio */
+.lv2-row { display: flex; gap: var(--gap); align-items: flex-start; }
+.lv2-cell { --a: 1.558; flex: var(--a) 1 0; min-width: 0; }
+.lv2-cell:has(> .tall) { --a: 0.79; }
+.lv2-cell:has(> .ly-tm) { --a: 1.855; }
+.lv2-cell > * { width: 100% !important; max-width: none !important; margin: 0 !important; }
+@media (max-width: 900px) {
+  .lv2-row { flex-direction: column; }
+  .lv2-cell { flex: none; width: 100%; }
 }
