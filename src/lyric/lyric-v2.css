@@ -1,0 +1,152 @@
+/* ───────────── Lyric V2: project column that folds into a rail, full-bleed gallery ───────────── */
+.lyv2 {
+  --gap: 8px;
+  --r-tile: 8px;
+  --lv2-open: clamp(320px, 29vw, 430px);
+  --lv2-rail: 88px;
+  --lv2-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.lv2 {
+  display: flex;
+  align-items: flex-start;
+  padding: 8px 8px 0 0;
+}
+.lv2-info {
+  position: sticky;
+  top: 8px;
+  flex: none;
+  width: var(--lv2-open);
+  height: calc(100vh - 16px - var(--nav-vis, 0px));
+  height: calc(100dvh - 16px - var(--nav-vis, 0px));
+  transition: width 0.55s var(--lv2-ease);
+  overflow: hidden;
+}
+.lv2.is-rail .lv2-info { width: var(--lv2-rail); }
+.lv2-gallery { flex: 1 1 auto; min-width: 0; }
+
+/* open state */
+.lv2-open {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--lv2-open);
+  padding: 16px 28px 20px 24px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: opacity 0.25s ease, transform 0.45s var(--lv2-ease);
+}
+.lv2.is-rail .lv2-open { opacity: 0; transform: translateX(-24px); pointer-events: none; }
+.lv2-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.lv2-lede {
+  margin: 10px 0 0;
+  font-size: 15px;
+  line-height: 1.15;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.lv2-tags {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+}
+.lv2-tags li {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  color: var(--ink);
+}
+.lv2-stats {
+  margin: 0 0 18px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--grey-200);
+}
+.lv2-stats > div { padding-top: 10px; }
+.lv2-stats dt { font-size: 26px; font-weight: 500; letter-spacing: -0.03em; color: var(--ink); line-height: 1; }
+.lv2-stats dd { margin: 6px 0 0; font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-3); }
+.lv2-body {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.4;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.lv2-visit {
+  margin-top: 20px;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 22px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: transform 0.3s var(--lv2-ease);
+}
+.lv2-visit:hover { transform: translateX(3px); }
+
+/* rail state */
+.lv2-rail {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--lv2-rail);
+  padding: 20px 0 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.lv2.is-rail .lv2-rail { opacity: 1; pointer-events: auto; transition: opacity 0.35s ease 0.3s; }
+.lv2-rail-name {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.lv2-rail-visit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink);
+}
+.lv2-rail-visit span { font-size: 9px; letter-spacing: 0.04em; text-transform: uppercase; }
+
+@media (prefers-reduced-motion: reduce) {
+  .lv2-info, .lv2-open, .lv2-rail { transition: none !important; }
+}
+@media (max-width: 900px) {
+  .lv2 { display: block; padding: 8px; }
+  .lv2-info { position: static; width: auto !important; height: auto; overflow: visible; }
+  .lv2-open { position: static; width: auto; opacity: 1 !important; transform: none !important; pointer-events: auto !important; gap: 28px; padding: 16px 8px 24px; }
+  .lv2-rail { display: none; }
+}

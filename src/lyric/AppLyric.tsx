@@ -160,6 +160,72 @@ function Impact() {
   )
 }
 
+/** Every tile of the case study, chapter by chapter (shared by both layouts). */
+export function Gallery() {
+  return (
+    <>
+    <Chapter id="introduction">
+      <HeroLaptop />
+      <RoleCards />
+      <Pair>
+        <PlatformStack />
+        <AgentLoop />
+      </Pair>
+      <Pair>
+        <PhoneAbout />
+        <AgentsTitle />
+      </Pair>
+      <MeshTablet />
+    </Chapter>
+
+    <Chapter id="strategy">
+      <Pair>
+        <WhyStack />
+        <StatsBento />
+      </Pair>
+      <Pair>
+        <motion.figure
+          className="ly-shot tall ly-terrain"
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.9, ease: X }}
+        >
+          <img src={img('s07a')} alt="Lyric wordmark over a wireframe landscape" loading="lazy" decoding="async" />
+        </motion.figure>
+        <LyricUI />
+      </Pair>
+      <CitiesGlobe />
+      <motion.figure
+        className="ly-shot wide ly-terrain"
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.2 }}
+        transition={{ duration: 0.9, ease: X }}
+      >
+        <img src={img('s09')} alt="Lyric type specimen on a lit cube, Light to Black" loading="lazy" decoding="async" />
+      </motion.figure>
+      <Pair>
+        <PaletteIndex />
+        <TypeSpecimen />
+      </Pair>
+      <Testimonial />
+      <ConnectBoard />
+      <Multiverse />
+      <Pair>
+        <StoryColumns />
+        <SpeakerStack />
+      </Pair>
+    </Chapter>
+
+    <Chapter id="impact">
+      <BeforeAfter />
+      <Impact />
+    </Chapter>
+    </>
+  )
+}
+
 export function AppLyric() {
   useEffect(() => {
     document.documentElement.classList.add('v3', 'v2', 'lyric')
@@ -179,64 +245,7 @@ export function AppLyric() {
             [{header.label.toUpperCase()}] — [{header.kicker}]
           </p>
 
-          <Chapter id="introduction">
-            <HeroLaptop />
-            <RoleCards />
-            <Pair>
-              <PlatformStack />
-              <AgentLoop />
-            </Pair>
-            <Pair>
-              <PhoneAbout />
-              <AgentsTitle />
-            </Pair>
-            <MeshTablet />
-          </Chapter>
-
-          <Chapter id="strategy">
-            <Pair>
-              <WhyStack />
-              <StatsBento />
-            </Pair>
-            <Pair>
-              <motion.figure
-                className="ly-shot tall ly-terrain"
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.9, ease: X }}
-              >
-                <img src={img('s07a')} alt="Lyric wordmark over a wireframe landscape" loading="lazy" decoding="async" />
-              </motion.figure>
-              <LyricUI />
-            </Pair>
-            <CitiesGlobe />
-            <motion.figure
-              className="ly-shot wide ly-terrain"
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.9, ease: X }}
-            >
-              <img src={img('s09')} alt="Lyric type specimen on a lit cube, Light to Black" loading="lazy" decoding="async" />
-            </motion.figure>
-            <Pair>
-              <PaletteIndex />
-              <TypeSpecimen />
-            </Pair>
-            <Testimonial />
-            <ConnectBoard />
-            <Multiverse />
-            <Pair>
-              <StoryColumns />
-              <SpeakerStack />
-            </Pair>
-          </Chapter>
-
-          <Chapter id="impact">
-            <BeforeAfter />
-            <Impact />
-          </Chapter>
+          <Gallery />
         </div>
       </main>
       <More />
