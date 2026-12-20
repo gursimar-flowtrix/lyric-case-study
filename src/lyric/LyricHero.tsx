@@ -35,7 +35,7 @@ export default function LyricHero() {
               <span className="c3">Lyric</span>
             </nav>
           </Item>
-          <Title className="t-h1 hero-title" text="A Webflow website for the platform supply chains decide on" delay={0.15} trailFrom={5} pixel />
+          <Title className="t-h1 hero-title" text="A Webflow website for the platform supply chains decide on" delay={0.15} pixel />
           <motion.p className="t-p18 c3 hero-sub" variants={subV}>
             Lyric is the AI-first platform supply chain teams use to model, plan and decide on one system, trusted by Coca-Cola Consolidated, BODYARMOR, Estée Lauder and Krispy Kreme. Flowtrix gave it a brand identity and a Webflow site built to match the product.
           </motion.p>
