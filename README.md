@@ -16,4 +16,4 @@ npm run dev      # local dev server
 npm run build    # builds / and /v2/ into dist/, then copies /versions/
 ```
 
-Hosting: pushes to `main` deploy to GitHub Pages (`.github/workflows/pages.yml`). `vercel.json` is included too, so the repo can also be imported into Vercel as is.
+Hosting: Vercel (`vercel.json`): every push to `main` deploys. Search engines and AI crawlers are kept out: no-index meta tags and an `X-Robots-Tag` header on every file, `robots.txt` and `ai.txt` disallow everything, and requests from known AI crawlers are redirected to a page that does not exist.

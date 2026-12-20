@@ -19,6 +19,18 @@
   ],
   "redirects": [
     {
+      "source": "/((?!robots\\.txt$|ai\\.txt$).*)",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "(?i).*(GPTBot|ChatGPT-User|ChatGPT-Agent|OAI-SearchBot|ClaudeBot|Claude-User|Claude-SearchBot|Claude-Web|anthropic-ai|Google-Extended|GoogleOther|Google-CloudVertexBot|Gemini-Deep-Research|GoogleAgent-Mariner|Applebot-Extended|PerplexityBot|Perplexity-User|CCBot|Bytespider|meta-externalagent|Meta-ExternalFetcher|FacebookBot|Amazonbot|cohere-ai|cohere-training-data-crawler|Diffbot|YouBot|DuckAssistBot|MistralAI-User|AI2Bot|omgili|Timpibot|ImagesiftBot|PetalBot|Kangaroo\\sBot|img2dataset|Scrapy|VelenPublicWebCrawler|Webzio-Extended|iaskspider|ia_archiver|archive\\.org_bot|Brightbot|PanguBot|Sidetrade|QualifiedBot|FirecrawlAgent|TikTokSpider).*"
+        }
+      ],
+      "destination": "/__no-ai-crawlers",
+      "permanent": false
+    },
+    {
       "source": "/v2",
       "destination": "/v2/",
       "permanent": false
