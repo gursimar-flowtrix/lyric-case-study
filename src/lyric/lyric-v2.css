@@ -5,10 +5,14 @@
   --lv2-rail: 88px;
   --lv2-ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
+/* the page sits in the same container as the nav, so the project column lines up
+   with the logo and the gallery ends under "Book a call" */
 .lv2 {
   display: flex;
   align-items: flex-start;
-  padding: 8px 8px 0 0;
+  width: var(--container);
+  margin-inline: auto;
+  padding: 8px 0 0;
 }
 .lv2-info {
   position: sticky;
@@ -28,7 +32,7 @@
   position: absolute;
   inset: 0 auto 0 0;
   width: var(--lv2-open);
-  padding: 16px 28px 20px 24px;
+  padding: 16px 32px 20px 0;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -89,7 +93,7 @@
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   opacity: 0;
   pointer-events: none;
@@ -117,20 +121,19 @@
   .lv2-info, .lv2-open, .lv2-rail { transition: none !important; }
 }
 @media (max-width: 900px) {
-  .lv2 { display: block; padding: 8px; }
+  .lv2 { display: block; padding: 8px 0 0; }
   .lv2-info { position: static; width: auto !important; height: auto; overflow: visible; }
   .lv2-open { position: static; width: auto; opacity: 1 !important; transform: none !important; pointer-events: auto !important; gap: 28px; padding: 16px 8px 24px; }
   .lv2-rail { display: none; }
 }
 
-/* gallery rows: one card, or two cards side by side, and every card the same
-   height: half the gallery width (the gallery is the size container). Two-up
-   cards are square. A single card keeps its own 972 x 624 design and is cropped
-   to that height; --crop sets which part shows (0 top, 0.5 middle, 1 bottom). */
+/* gallery rows: one card, or two cards side by side, all the same height: a single
+   card's own 972 x 624 design at full width, so nothing is cropped. Two-up cards
+   come out at about their own 474 x 600 portrait shape. */
 .lv2-gallery { container-type: inline-size; }
 .lv2-row { display: flex; gap: var(--gap); }
 .lv2-cell {
-  --h: calc((100cqw - var(--gap)) / 2);
+  --h: calc(100cqw * 624 / 972);
   flex: 1 1 0;
   min-width: 0;
   height: var(--h);
@@ -140,22 +143,11 @@
 }
 .lv2-cell > * { width: 100% !important; max-width: none !important; margin: 0 !important; }
 .lv2-cell > .tall { aspect-ratio: auto !important; height: 100% !important; }
-.lv2-cell:only-child > :not(.ly-ba) {
-  margin-top: calc(-1 * var(--crop, 0.5) * (100cqw * 624 / 972 - var(--h))) !important;
-}
-.lv2-cell:has(> .ly-laptop) { --crop: 0.35; }
-.lv2-cell:has(> .ly-roles) { --crop: 0.3; }
-.lv2-cell:has(> .ly-mesh) { --crop: 0.4; }
-.lv2-cell:has(> .ly-cities) { --crop: 0.62; }
-.lv2-cell:has(> .ly-terrain) { --crop: 0.5; }
-.lv2-cell:has(> .ly-cb) { --crop: 0.45; }
-.lv2-cell:has(> .ly-mv) { --crop: 0.55; }
 .lv2-cell:has(> .ly-ba) { height: auto; overflow: visible; }
 @media (max-width: 900px) {
   .lv2-gallery { container-type: normal; }
   .lv2-row { flex-direction: column; }
   .lv2-cell { flex: none; width: 100%; height: auto; }
-  .lv2-cell:only-child > :not(.ly-ba) { margin-top: 0 !important; }
   .lv2-cell > .tall { aspect-ratio: 474 / 600 !important; height: auto !important; }
 }
 
@@ -186,7 +178,3 @@
   .lyv2 .ly-ba-l, .lyv2 .ly-ba-r { top: 3cqw; }
   .lyv2 .ly-ba-win { top: 6.9cqw; }
 }
-/* "Why attend" in a square card: start the stack higher so the text fits */
-.lyv2 .lv2-cell > .ly-why .ly-why-card { top: 15%; }
-.lyv2 .lv2-cell > .ly-why .ly-why-card img { aspect-ratio: 349 / 165; }
-.lyv2 .lv2-cell > .ly-why .ly-why-head { height: 14cqw; }
